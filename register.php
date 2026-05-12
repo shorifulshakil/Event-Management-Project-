@@ -211,12 +211,12 @@
                 </div>
                 <div class="footer-column">
                     <div class="student-info">
-                        <p><strong>Name:</strong> MD. Shoriful Islam Shakil</p>
-                        <p><strong>ID:</strong> 23303006</p>
+                       <p><strong>Name:</strong> MD. Shoriful Islam Shakil & Ayasha Siddiqua </p>
+                        <p><strong>ID:</strong> 23303006 & 23303063</p>
                         <p><strong>Programme:</strong> BCSE</p>
-                        <p><strong>Course Code:</strong> 434</p> 
-                        <p><strong>Course Name:</strong> Database Management System</p>
-                        <p><strong>Course Instructor:</strong> Dipta Mohon Das </p>
+                        <p><strong>Course Code:</strong> CSE 3391</p> 
+                        <p><strong>Course Name:</strong> Web Engineering</p>
+                        <p><strong>Course Instructor:</strong> Naeem Mia </p>
                     </div>
                 </div>
             </div>
