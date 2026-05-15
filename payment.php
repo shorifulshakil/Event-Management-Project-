@@ -315,8 +315,8 @@ try {
                 <div class="footer-column">
                     <h4>Contact Info</h4>
                     <p>📧 info@eventpro.com</p>
-                    <p>📞 +1 (555) 123-4567</p>
-                    <p>📍 123 Event Street, City</p>
+                    <p>📞 +1 (8880) 123-4567</p>
+                    <p>📍 Uttara , Dhaka 1230</p>
                 </div>
             </div>
         </div>
